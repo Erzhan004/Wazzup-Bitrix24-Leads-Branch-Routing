@@ -28,6 +28,7 @@ Set:
 - `lead.city_field`
 - `lead.statuses.unprocessed` / `processed`
 - `branches.*.category_id` / `stage_id` / `cities` / `phone`
+- `deal.source_id` (Bitrix SOURCE STATUS_ID)
 - `wazzup.branch_reply_template` (optional)
 
 ## Example logs

@@ -163,10 +163,12 @@ final class FlowOrchestrator
       "Спасибо! Ваш филиал — {branch}.\n\nТелефон для связи:\n{phone}\n\nМы уже передали вашу заявку менеджеру.\n***************************\nРақмет! Сіздің филиалыңыз — {branch}.\n\nБайланыс телефоны:\n{phone}\n\nӨтініміңізді менеджерге жібердік."
     );
 
+    $replyName = $branch->replyName !== '' ? $branch->replyName : $branch->name;
+
     $text = strtr($template, [
-      '{branch}' => $branch->name,
+      '{branch}' => $replyName,
       '{phone}' => $branch->phone,
-      '{city}' => $branch->name,
+      '{city}' => $replyName,
     ]);
 
     $chatId = $message->chatId !== ''

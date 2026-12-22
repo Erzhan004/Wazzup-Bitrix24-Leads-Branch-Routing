@@ -68,6 +68,11 @@ final class DealService
       'opened' => 'Y',
     ];
 
+    $sourceId = trim((string) $this->config->get('deal.source_id', ''));
+    if ($sourceId !== '') {
+      $fields['sourceId'] = $sourceId;
+    }
+
     if ($branch->assignedById !== null) {
       $fields['assignedById'] = $branch->assignedById;
     }
@@ -91,6 +96,7 @@ final class DealService
       'branch' => $branch->key,
       'categoryId' => $branch->categoryId,
       'stageId' => $branch->stageId,
+      'sourceId' => $sourceId !== '' ? $sourceId : null,
     ]);
 
     return $dealId;

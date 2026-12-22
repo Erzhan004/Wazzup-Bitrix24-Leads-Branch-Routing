@@ -17,6 +17,7 @@ final readonly class Branch
     public string $stageId,
     public ?int $assignedById,
     public string $phone = '',
+    public string $replyName = '',
   ) {
   }
 }

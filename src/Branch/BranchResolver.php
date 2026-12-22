@@ -43,6 +43,7 @@ final class BranchResolver
               ? (int) $branch['assigned_by_id']
               : null,
             phone: (string) ($branch['phone'] ?? ''),
+            replyName: (string) ($branch['reply_name'] ?? $branch['name'] ?? ''),
           );
         }
       }

@@ -183,6 +183,7 @@ return [
 
     'uralsk' => [
       'name' => 'Уральск',
+      'reply_name' => 'Орал',
       'phone' => '+7 701 950 0965',
       'cities' => [
         'уральск',
@@ -219,6 +220,8 @@ return [
   'deal' => [
     // Placeholders: {branch}, {phone}, {city}, {lead_id}
     'title_template' => 'Заявка WhatsApp — {branch} — +{phone}',
+    // Bitrix SOURCE STATUS_ID for «Whatsapp 77087088811» (crm.status.list ENTITY_ID=SOURCE)
+    'source_id' => 'WZ9203b0db-0749-4ec2-b5f0-2bf3e8e52de3',
   ],
 
   'security' => [
